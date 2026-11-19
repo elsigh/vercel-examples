@@ -2,7 +2,7 @@
 
 This is a porfolio site template complete with a blog. Includes:
 
-- MDX and Markdown support
+- Markdown support
 - Optimized for SEO (sitemap, robots, JSON-LD schema)
 - RSS Feed
 - Dynamic OG images
@@ -10,6 +10,10 @@ This is a porfolio site template complete with a blog. Includes:
 - Tailwind v4
 - Vercel Speed Insights / Web Analytics
 - Geist font
+
+The lightweight renderer supports headings, paragraphs, emphasis, inline code,
+and highlighted fenced code. Raw HTML is displayed as text, and heading anchors
+use normalized slugs. JSX and executable MDX are not evaluated.
 
 ## Demo
 
